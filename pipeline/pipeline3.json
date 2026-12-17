@@ -3,32 +3,9 @@
 	"properties": {
 		"activities": [
 			{
-				"name": "extract datas",
-				"type": "ExecutePipeline",
-				"dependsOn": [],
-				"policy": {
-					"secureInput": false
-				},
-				"userProperties": [],
-				"typeProperties": {
-					"pipeline": {
-						"referenceName": "pipeline1",
-						"type": "PipelineReference"
-					},
-					"waitOnCompletion": true
-				}
-			},
-			{
 				"name": "Extract fact from src",
 				"type": "ExecutePipeline",
-				"dependsOn": [
-					{
-						"activity": "extract datas",
-						"dependencyConditions": [
-							"Succeeded"
-						]
-					}
-				],
+				"dependsOn": [],
 				"policy": {
 					"secureInput": false
 				},

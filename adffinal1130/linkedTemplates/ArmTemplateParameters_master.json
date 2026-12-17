@@ -29,9 +29,6 @@
 		"git_properties_typeProperties_url": {
 			"value": "https://raw.githubusercontent.com"
 		},
-		"trigger2_properties_typeProperties_scope": {
-			"value": "/subscriptions/29ee2f9a-be8b-4a15-a32c-975c3b47cc65/resourceGroups/rg-1130/providers/Microsoft.Storage/storageAccounts/tp1130"
-		},
 		"containerUri": {
 			"value": ""
 		},

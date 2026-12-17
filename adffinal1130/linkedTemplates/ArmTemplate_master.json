@@ -39,10 +39,6 @@
 			"type": "string",
 			"defaultValue": "https://raw.githubusercontent.com"
 		},
-		"trigger2_properties_typeProperties_scope": {
-			"type": "string",
-			"defaultValue": "/subscriptions/29ee2f9a-be8b-4a15-a32c-975c3b47cc65/resourceGroups/rg-1130/providers/Microsoft.Storage/storageAccounts/tp1130"
-		},
 		"containerUri": {
 			"type": "string",
 			"metadata": "URI to storage account containing linked ARM templates"
@@ -93,9 +89,6 @@
 					},
 					"git_properties_typeProperties_url": {
 						"value": "[parameters('git_properties_typeProperties_url')]"
-					},
-					"trigger2_properties_typeProperties_scope": {
-						"value": "[parameters('trigger2_properties_typeProperties_scope')]"
 					}
 				}
 			},

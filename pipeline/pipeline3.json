@@ -1,8 +1,0 @@
-{
-	"name": "pipeline3",
-	"properties": {
-		"annotations": [],
-		"lastPublishTime": "2026-12-15T08:25:34Z"
-	},
-	"type": "Microsoft.DataFactory/factories/pipelines"
-}

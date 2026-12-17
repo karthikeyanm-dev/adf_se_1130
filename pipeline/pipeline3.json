@@ -1,24 +1,6 @@
 {
 	"name": "pipeline3",
 	"properties": {
-		"activities": [
-			{
-				"name": "Extract fact from src",
-				"type": "ExecutePipeline",
-				"dependsOn": [],
-				"policy": {
-					"secureInput": false
-				},
-				"userProperties": [],
-				"typeProperties": {
-					"pipeline": {
-						"referenceName": "pipeline2",
-						"type": "PipelineReference"
-					},
-					"waitOnCompletion": true
-				}
-			}
-		],
 		"annotations": [],
 		"lastPublishTime": "2026-12-15T08:25:34Z"
 	},

@@ -1,0 +1,16 @@
+{
+	"name": "adffinal1130",
+	"properties": {
+		"trustModeClaimForMi": {
+			"value": "Disabled",
+			"editable": true,
+			"isExplicitlySet": false
+		}
+	},
+	"location": "centralindia",
+	"identity": {
+		"type": "SystemAssigned",
+		"principalId": "798c1ade-de96-498a-a585-eccf7503ae8f",
+		"tenantId": "404c1461-7712-429a-97a6-9858d8f420ad"
+	}
+}
